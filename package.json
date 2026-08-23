@@ -1,0 +1,10 @@
+{
+  "name": "ues-iccis-gestor-proyectos",
+  "version": "1.0.0",
+  "description": "Gestor de proyectos academicos UES/ICCIS. Aplica los patrones Builder, Adapter y Observer.",
+  "main": "src/demo.js",
+  "scripts": {
+    "start": "node src/demo.js"
+  },
+  "license": "MIT"
+}
