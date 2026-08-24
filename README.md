@@ -28,13 +28,27 @@ La aplicación combina tres patrones de diseño de software:
    git clone <URL-del-repositorio>
    cd ues-iccis-gestor-proyectos
    ```
-2. Corré la demostración:
-   ```bash
-   node src/demo.js
-   ```
-   (o `npm start`, que hace lo mismo)
+2. Hay dos formas de correrla:
+   - **Modo interactivo** (recomendado para probarla a mano), con un menú por consola:
+     ```bash
+     node src/cli.js
+     ```
+     (o `npm run cli`)
+   - **Demo automática**, que arma un escenario completo sin pedir nada:
+     ```bash
+     node src/demo.js
+     ```
+     (o `npm start`)
 
 No hace falta instalar nada más: el proyecto usa solo JavaScript nativo de Node.js.
+
+## Modo interactivo (`src/cli.js`)
+
+Un menú por consola donde podés crear profesores y estudiantes, armar un proyecto de la UES con
+el Builder, adaptar un proyecto del ICCIS con el Adapter, y agregarle evaluaciones a un proyecto
+existente para ver en vivo cuándo se disparan las notificaciones del Observer (`[Aviso para...]`
+y `[Registro ICCIS...]`), solo cuando el estado del proyecto realmente cambia de "abierto" a
+"cerrado".
 
 ## Qué hace la demo (`src/demo.js`)
 
@@ -58,5 +72,6 @@ codigo/
     ├── adapters/         # IccisProjectAdapter (patrón Adapter)
     ├── observers/        # NotificadorProfesor, NotificadorICCIS (patrón Observer)
     ├── reportes/         # Función auxiliar para imprimir un resumen de un Proyecto
-    └── demo.js           # Punto de entrada: arma el escenario completo
+    ├── demo.js           # Punto de entrada: arma el escenario completo automáticamente
+    └── cli.js            # Punto de entrada interactivo: menú por consola
 ```

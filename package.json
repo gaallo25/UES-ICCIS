@@ -4,7 +4,8 @@
   "description": "Gestor de proyectos academicos UES/ICCIS. Aplica los patrones Builder, Adapter y Observer.",
   "main": "src/demo.js",
   "scripts": {
-    "start": "node src/demo.js"
+    "start": "node src/demo.js",
+    "cli": "node src/cli.js"
   },
   "license": "MIT"
 }
